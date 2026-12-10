@@ -35,6 +35,18 @@ From the sample data (see `reports/kpi_report.md`):
 - The lane table covers only LTL lanes out of Orlando.
 - Weekly data is summed before rates are calculated, which keeps busier weeks from being underweighted.
 
+## Companion dashboard
+
+I also built an interactive web dashboard on the same three sample files. It shows:
+
+- **Headline cards:** shipments, freight spend, parcel and LTL cost per shipment, on-time %, and accessorials as a share of spend, each with the last 4 weeks compared to the 4 before.
+- **Weekly trends:** spend by mode and on-time % by week.
+- **Carrier scorecard:** a table and an on-time chart by carrier.
+- **Accessorials and lanes:** charges by type (fuel, residential, liftgate and others) and the top LTL lanes.
+- **Rate shopping:** estimated savings from choosing the lowest-cost carrier.
+
+This repo recalculates the same KPIs in Python and SQL, with tests, so the dashboard's numbers can be checked.
+
 ## Project layout
 
 ```
