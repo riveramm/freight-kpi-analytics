@@ -1,0 +1,9 @@
+lane,shipments,avg_weight_lb,avg_cost,transit_days,ontime_pct
+"Orlando, FL to Atlanta, GA",410,3150,248.0,2,94.0
+"Orlando, FL to Miami, FL",385,2800,214.0,2,95.0
+"Orlando, FL to Charlotte, NC",330,3400,296.0,3,92.0
+"Orlando, FL to Dallas, TX",262,3900,412.0,4,90.0
+"Orlando, FL to Nashville, TN",240,3050,318.0,3,93.0
+"Orlando, FL to Chicago, IL",205,4200,486.0,4,89.0
+"Orlando, FL to Houston, TX",188,3700,395.0,4,91.0
+"Orlando, FL to Columbus, OH",146,3600,421.0,4,90.0

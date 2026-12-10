@@ -1,0 +1,13 @@
+type,mode,amount
+Fuel surcharge,Parcel,18462.95
+Residential,Parcel,10312.63
+Area / limited access,Parcel,7314.1
+Corrections,Parcel,3765.56
+Handling / liftgate,Parcel,4865.93
+Other,Parcel,2289.4
+Fuel surcharge,LTL,93904.31
+Residential,LTL,31981.66
+Area / limited access,LTL,25488.46
+Corrections,LTL,37716.73
+Handling / liftgate,LTL,53559.24
+Other,LTL,31452.41
