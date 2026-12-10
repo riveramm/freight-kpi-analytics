@@ -47,6 +47,10 @@ I also built an interactive web dashboard on the same three sample files. It sho
 
 This repo recalculates the same KPIs in Python and SQL, with tests, so the dashboard's numbers can be checked.
 
+![Dashboard overview](reports/dashboard_overview.png)
+
+![Carrier scorecard](reports/dashboard_carriers.png)
+
 ## Project layout
 
 ```
