@@ -17,6 +17,24 @@ shipper or carrier.
 - **Top lanes:** the highest-volume lanes with cost, transit time and on-time %.
 - **Outputs:** `reports/kpi_report.md` and `reports/on_time_by_mode.png`.
 
+## Key findings
+
+From the sample data (see `reports/kpi_report.md`):
+
+- **Cost per shipment:** LTL averages about $303, versus $9.36 for parcel.
+- **On-time %:** LTL is 91.9%, versus 94.3% for parcel.
+- **Damage claims per 1,000 shipments:** LTL is 19.3, versus 4.7 for parcel.
+- **Accessorial share of spend:** 16.0% for LTL, versus 11.0% for parcel.
+- **Top lane by volume:** Orlando to Atlanta, with 410 shipments at $248 each.
+
+![On-time performance by mode](reports/on_time_by_mode.png)
+
+## Limitations
+
+- The data is a small sample, so the figures show how the calculations work, not real performance.
+- The lane table covers only LTL lanes out of Orlando.
+- Weekly data is summed before rates are calculated, which keeps busier weeks from being underweighted.
+
 ## Project layout
 
 ```
